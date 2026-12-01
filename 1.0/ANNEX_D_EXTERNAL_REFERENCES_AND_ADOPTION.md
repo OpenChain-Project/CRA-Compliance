@@ -1,3 +1,4 @@
+
 # Annex D - External References, Use, Tooling, and Adoption
 
 This living register supports the OpenChain CRA Compliance Requirements & Checklist.
@@ -107,3 +108,4 @@ This section lists public materials describing how tools or workflows relate to 
 | No. | Organization / Product | Description | Country | Basis / Status | Public Reference |
 | :-- | :-- | :-- | :-- | :-- | :-- |
 | 1 | **Reliza (ReARM)** | ReARM's EU CRA use-case page describes workflows for release SBOMs, vulnerability handling, artifact distribution, and due-diligence evidence. Its OpenChain mapping page relates ReARM capabilities to checklist themes including governance, SBOM lifecycle, vulnerability handling, and technical documentation and evidence. | Canada | `public-reference`; `tooling-reference` | [EU CRA use case](https://rearmhq.com/use-cases/eu-cra/); [OpenChain CRA Checklist mapping](https://rearmhq.com/use-cases/openchain-cra-mapping/) |
+| Anchore | What the EU CRA 24-Hour Deadline Means for Your SBOM | Public article referencing the OpenChain CRA Compliance Requirements & Checklist and mapping checklist activities to SBOM, vulnerability-management, VEX, and reporting capabilities provided by Anchore Enterprise. | public-reference, tooling-reference, in-use/mapped | https://anchore.com/blog/what-eu-cra-24-hour-deadline-means-for-your-sbom/ |
